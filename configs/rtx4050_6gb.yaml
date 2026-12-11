@@ -1,0 +1,11 @@
+# Hardware profile for 6 GB VRAM GPUs (e.g., NVIDIA RTX 4050 Laptop)
+model_id: "runwayml/stable-diffusion-v1-5"
+resolution: 512
+dtype: "float16"
+low_vram: true
+num_inference_steps: 25
+guidance_scale: 7.5
+layout_guidance_scale: 2.5
+layout_stop_fraction: 0.45
+tome_ratios: [0.0, 0.25, 0.50]
+benchmark_limit: 150

@@ -1,0 +1,10 @@
+torch>=2.2.0
+torchvision>=0.17.0
+diffusers>=0.29.0
+transformers>=4.42.0
+accelerate>=0.31.0
+peft>=0.11.0
+torchmetrics[image]>=1.4.0
+Pillow>=10.0.0
+matplotlib>=3.8.0
+pytest>=8.0.0
